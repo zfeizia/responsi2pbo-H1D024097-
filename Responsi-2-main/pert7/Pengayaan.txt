@@ -1,0 +1,28 @@
+Pertanyaan Refleksi
+Setelah menyelesaikan kode, jawab pertanyaan berikut:
+
+1. Apa perbedaan antara interface dengan class biasa?
+2. Mengapa interface tidak memiliki implementasi method di dalamnya?
+3. Apa tujuan penggunaan keyword "implements" pada sebuah class?
+4. Apakah sebuah class dapat mengimplementasikan lebih dari satu interface? Jelaskan dan berikan contoh sederhana.
+5. Jika sebuah class mengimplementasikan interface, apa yang terjadi jika class tersebut tidak mengimplementasikan semua method dari interface tersebut?
+
+JAWABAN
+
+1. Perbedaan antara interface dengan class biasa adalah interface hanya berisi aturan atau kontrak perilaku, sedangkan
+class biasa berisi data + implementasi. Interface tidak memiliki atribut biasa dan semua method default-nya abstrak.
+Interface tidak bisa dibuat objek langsung, hanya bisa diimplementasikan oleh class.
+
+2. Karena tujuan interface adalah mendefinisikan apa yang harus dilakukan, bukan bagaimana caranya. Implementasi
+diberikan kepada class yang mengimplementasikannya.
+
+3. Keyword implements digunakan oleh sebuah class untuk menyatakan bahwa class tersebut memenuhi kontrak method yang
+ada di interface, dan bersedia memberikan implementasinya.
+
+4. Class bisa mengimplementasikan banyak interface sekaligus. Karena Java tidak mendukung multiple inheritance antar
+class, interface menjadi cara untuk memberi “banyak kemampuan” ke satu class tanpa konflik pewarisan. Dengan mengimplementasikan
+beberapa interface, sebuah class wajib menyediakan (override) semua method yang ada di setiap interface tersebut.
+Jadi class tersebut bisa bertindak sebagai banyak “tipe perilaku” sekaligus.
+
+5. Class tersebut akan error, karena belum memenuhi kontrak. Solusinya adalah mengimplementasikan semua method
+atau menjadikannya abstract class.

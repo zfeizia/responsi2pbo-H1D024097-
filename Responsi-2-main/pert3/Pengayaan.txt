@@ -1,0 +1,27 @@
+Pertanyaan Refleksi
+Setelah menyelesaikan kode, jawab pertanyaan berikut:
+
+1. Apa fungsi keyword 'extends' dalam deklarasi class Java?
+2. Jelaskan perbedaan antara Method Overloading (yang ada di latihan sebelumnya) dengan Method Overriding (yang ada di latihan ini)!
+3. Apa kegunaan keyword 'super' di dalam constructor subclass (Manajer)?
+4. Jika variabel di class Karyawan diubah access modifier-nya menjadi 'private', apa yang akan terjadi pada class Manajer? Bagaimana solusinya?
+5. Mengapa kita perlu menggunakan Inheritance? Apa keuntungan utamanya dibandingkan membuat dua class yang terpisah sama sekali (misal class Karyawan dan class Manajer dibuat terpisah tanpa hubungan)?
+
+Jawaban:
+1. Keyword extends digunakan untuk menyatakan bahwa sebuah class adalah turunan (subclass) dari class lain (superclass). Dengan extends,
+subclass otomatis mewarisi atribut dan method dari superclass sehingga tidak perlu menulis ulang fitur yang sama.
+
+2. Perbedaan Method Overloading dan Method Overriding adalah, kalau method overloading terjadi ketika satu class memiliki beberapa method
+dengan nama sama tetapi parameter berbeda. Tujuannya untuk memberikan variasi pemanggilan method. Sedangkan, Method Overriding terjadi ketika
+subclass membuat ulang method yang sama persis seperti di superclass (nama dan parameter sama), tetapi dengan isi (implementasi) yang berbeda.
+Tujuannya agar perilaku method dapat disesuaikan oleh subclass.
+
+3. Keyword super digunakan untuk memanggil constructor milik superclass. Ini penting agar atribut yang diwarisi dari superclass dapat diinisialisasi
+dengan benar sebelum constructor subclass berjalan.
+
+4. Jika atribut superclass dibuat private, subclass tidak dapat mengaksesnya secara langsung. Akibatnya akan muncul error.Solusinya,
+gunakan getter dan setter, atau ubah aksesnya menjadi protected agar subclass dapat mengaksesnya secara langsung.
+
+5. Inheritance membantu menghindari pengulangan kode. Dengan membuat class Manajer sebagai turunan Karyawan, kita tidak perlu menduplikasi
+atribut dan method yang sama. Keuntungan utamanya adalah kode menjadi lebih rapi, mudah di-maintain, dan perubahan di superclass otomatis berlaku di subclass.
+

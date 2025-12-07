@@ -1,0 +1,25 @@
+Setelah anda menyelesaikan kode, tolong jawab pertanyaan dibawah ini ya =
+
+
+1. Apa tujuan utama adanya interface dalam pemrograman berorientasi objek, dan bagaimana interface membantu menciptakan kontrak perilaku?
+2. Mengapa interface dapat memiliki banyak implementasi, dan apa makna konseptual dari kemampuan tersebut dalam desain sistem?
+3. Apa perbedaan mendasar antara extends dan implements dalam konteks interface, jika dilihat secara konsep tanpa melihat contoh kode?
+4. Apa alasan diperkenalkannya default method dalam interface, dan bagaimana fitur ini memengaruhi keberlangsungan (compatibility) suatu sistem yang sudah berjalan?
+5. Bagaimana konsep multiple interface memperluas fleksibilitas desain tanpa menimbulkan masalah kompleksitas yang biasa muncul pada multiple inheritance?
+
+JAWABAN
+
+1. Tujuan utama interface adalah mendefinisikan aturan atau perilaku yang wajib dimiliki class tanpa menentukan detail implementasinya. Dengan begitu,
+interface bertindak sebagai kontrak: siapa pun yang mengimplementasikannya harus memberikan perilaku sesuai aturan tersebut.
+
+2. Karena interface hanya menentukan syarat perilaku, maka banyak class dengan cara kerja berbeda tetap bisa memenuhi kontrak yang sama.
+Secara konsep, ini mencerminkan fleksibilitas dan memungkinkan berbagai jenis objek berperilaku seragam dari sudut pandang penggunaan.
+
+3. Perbedaan mendasar antara extends dan implements (secara konsep) yaitu extends digunakan untuk mewarisi struktur dan perilaku nyata dari superclass. Sedangkan,
+implements digunakan untuk memenuhi kontrak perilaku dari interface tanpa mewarisi implementasinya. Extends berarti “mewarisi”, sedangkan implements berarti “memenuhi ketentuan”.
+
+4. Default method diperkenalkan supaya interface bisa bertambah fitur tanpa merusak program yang sudah berjalan. Sebelum ada default method, jika interface ditambah
+satu method baru, semua class yang mengimplementasikannya akan error. Dengan default method, interface bisa berevolusi tanpa memaksa perubahan besar pada class lama.
+
+5. Multiple inheritance sering menimbulkan konflik implementasi (“dua parent punya kode berbeda untuk method yang sama”). Interface tidak membawa implementasi, hanya aturan,
+sehingga tidak ada konflik kode. Class bebas menggabungkan banyak interface dan menentukan sendiri implementasinya. Hasilnya: fleksibel, tetapi tetap aman dan sederhana.

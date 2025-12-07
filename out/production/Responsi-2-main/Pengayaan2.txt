@@ -1,0 +1,40 @@
+Pertanyaan Refleksi
+Setelah menyelesaikan kode, jawab pertanyaan berikut:
+
+1. Apa yang dimaksud dengan constructor overloading dalam pemrograman berorientasi objek?
+2. Bagaimana cara Java membedakan constructor yang memiliki nama sama namun parameter berbeda?
+3. Apa perbedaan antara mengakses variabel secara langsung (misalnya: objek.variabel = nilai) dengan menggunakan method setter?
+4. Jelaskan konsep encapsulation dan bagaimana method dapat membantu melindungi data dalam sebuah class!
+5. Mengapa constructor tidak memiliki return type, bahkan tidak menggunakan kata kunci void?
+
+Jawaban
+1. Constructor overloading itu ketika sebuah kelas punya lebih dari satu constructor dengan nama sama
+(nama constructor selalu nama kelas), tapi punya daftar parameter yang berbeda. Tujuannya supaya kita
+bisa membuat objek dengan cara berbeda, misalnya ada constructor tanpa parameter (default), ada yang
+terima umur & berat, ada yang terima umur, berat, tinggi, dll.
+
+2. Java membedakan berdasarkan signature, yaitu jumlah, tipe, dan urutan parameternya. Kalau parameter
+berbeda misalnya Orang(int) vs Orang(String) atau Orang(int, String)), itu dianggap constructor yang berbeda.
+Java memilih constructor yang cocok pada waktu kompilasi berdasarkan argumen yang kita berikan.
+Java tidak membedakan berdasarkan return type.
+
+3. Kalau akses langsung (obj.variabel = nilai;), berarti kita memberikan nilai secara langsung ke field di dalam objek.
+Menggunakan cara ini tidak ada proses validasi, tidak dapat memantau perubahan yang terjadi, dan dapat melanggar prinsip
+enkapsulasi dalam pemrograman berorientasi objek.
+Sedangkan melalui setter (obj.setVariabel(nilai)) berarti perubahan nilai dilakukan melalui sebuah metode. Keuntungan
+penggunaan setter adalah kita dapat menambahkan validasi (misalnya memastikan nilai tidak negatif), melakukan penyesuaian
+atau normalisasi nilai, mencatat perubahan, menjalankan proses tambahan, atau menolak nilai yang tidak sesuai.
+Jadi, penggunaan setter lebih aman, lebih terkontrol, dan lebih sesuai dengan prinsip enkapsulasi.
+
+4. Konsep enkapsulasi adalah cara untuk menyembunyikan data di dalam sebuah class agar tidak bisa diakses atau diubah
+sembarangan dari luar. Biasanya dilakukan dengan membuat field bersifat private, lalu menyediakan cara yang aman untuk
+mengaksesnya melalui method seperti getter dan setter. Dengan begitu, data di dalam class tetap terjaga.
+Method membantu melindungi data karena setiap perubahan atau pengambilan nilai harus melewati method tersebut.
+Di dalam method, kita bisa menambahkan pengecekan, menolak nilai yang tidak valid, atau melakukan penyesuaian sebelum
+data disimpan. Jadi, method berfungsi sebagai “gerbang” yang memastikan data di dalam class tetap aman, konsisten, dan
+tidak rusak akibat input yang salah.
+
+5. Constructor tidak memiliki return type karena fungsinya memang bukan untuk mengembalikan nilai, tetapi untuk
+menyiapkan atau menginisialisasi objek saat pertama kali dibuat. Java sudah otomatis membuat dan mengembalikan objek
+baru melalui keyword new, jadi constructor tidak perlu menuliskan tipe pengembalian. Kalau constructor diberi return
+type, maka Java akan menganggapnya sebagai method biasa, bukan sebagai constructor.

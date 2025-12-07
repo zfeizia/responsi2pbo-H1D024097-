@@ -1,0 +1,31 @@
+Pertanyaan Refleksi
+Setelah menyelesaikan kode, jawab pertanyaan berikut:
+
+1. Apa itu abstract class dan Kenapa kita membutuhkan Abstarct class?
+2. Apa perbedaan utama antara abstract class dan class biasa dalam pemrograman berorientasi objek? 
+3. Mengapa subclass wajib mengimplementasikan semua abstract method dari parent class?
+4. Mengapa abstract method tidak boleh memiliki isi implementasi di dalam abstract class?
+5. Bagaimana abstract class dapat mendukung konsep polimorfisme, dan mengapa objek yang direferensikan melalui tipe abstract class tetap dapat menjalankan perilaku berbeda pada masing-masing subclass?
+
+JAWABAN
+
+1. Abstract class adalah class yang tidak bisa dibuat objeknya secara langsung dan biasanya berisi kerangka
+dasar yang harus diikuti oleh subclass. Kita membutuhkannya ketika ada konsep yang bersifat umum, tetapi
+implementasinya berbeda-beda di setiap subclass. Abstract class membantu membuat struktur yang konsisten sambil
+tetap memberi kebebasan pada subclass untuk menentukan detailnya.
+
+2. Perbedaan utama antara abstract class dan class biasa adalah Abstract class tidak bisa di-instansiasi,
+sedangkan class biasa bisa. Abstract class dapat memiliki abstract method, yaitu method tanpa isi, sementara
+class biasa tidak boleh memiliki method yang kosong seperti itu. Abstract class biasanya menjadi kerangka dasar,
+sedangkan class biasa langsung bisa digunakan membuat objek.
+
+3. Karena abstract method hanya kontrak dari parent class tentang perilaku yang harus dimiliki oleh subclass.
+Agar class tersebut dapat digunakan secara lengkap, subclass wajib mengisi cara kerjanya. Jika tidak diimplementasikan,
+perilakunya tidak jelas.
+
+4. Karena abstract method hanya mendefinisikan apa yang harus dilakukan, bukan bagaimana melakukannya. Detail
+implementasi diserahkan kepada subclass, sehingga method tersebut tidak boleh berisi kode di dalam abstract class.
+
+5. Abstract class dapat digunakan sebagai tipe referensi. Artinya, satu referensi abstract class bisa menunjuk ke berbagai
+objek subclass. Walaupun tipenya abstract, method yang dijalankan tetap milik subclass. Ini memungkinkan perilaku berbeda
+bergantung pada objek yang sebenarnya digunakan (polimorfisme).
