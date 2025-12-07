@@ -5,8 +5,4 @@
 **Shift Baru:** SHIFT G    
 **Shift KRS:** SHIFT G
 
----
-
-#  Responsi 2 PBO
-
 Repositori ini berisi solusi lengkap untuk tugas Responsi 2 mata kuliah Pemrograman Berorientasi Objek (PBO). Proyek ini berfokus pada implementasi dan pemahaman konsep-konsep OOP fundamental hingga tingkat lanjut dalam bahasa pemrograman Java.
